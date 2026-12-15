@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#174c3d">
+
+    <title>LOST IN SUJOOD | Islamic Website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">LOST IN <span>SUJOOD</span></div>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#quran">Quran</a>
+        <a href="#hadith">Hadith</a>
+        <a href="#duas">Daily Duas</a>
+        <a href="#tasbeeh">Tasbeeh</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO YOUR ISLAMIC SPACE</p>
+
+        <h1>Find Peace in<br>
+        <span>Remembering Allah</span></h1>
+
+        <p class="arabic">وَاذْكُرُوا اللَّهَ كَثِيرًا</p>
+
+        <p class="hero-text">
+            A journey towards peace, faith and a stronger connection
+            with Allah.
+        </p>
+
+        <a href="#quran" class="main-btn">Explore Islam</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <h2>Welcome to Lost in Sujood</h2>
+    <p>
+        A peaceful place to reconnect with Allah through the Holy Quran,
+        authentic Hadith, daily Duas and Islamic reminders.
+    </p>
+</section>
+
+<!-- QURAN -->
+<section class="section feature" id="quran">
+    <h2>The Holy Quran</h2>
+    <p>Read, reflect and find guidance in the words of Allah.</p>
+    <div class="feature-card">
+        <div class="arabic">الْقُرْآنُ الْكَرِيمُ</div>
+        <h3>Quran Kareem</h3>
+        <p>Your daily connection with the words of Allah.</p>
+    </div>
+</section>
+
+<!-- HADITH -->
+<section class="section feature" id="hadith">
+    <h2>Daily Hadith</h2>
+    <div class="feature-card">
+        <p>
+            The best among you are those who learn the Quran
+            and teach it.
+        </p>
+        <small>Sahih al-Bukhari 5027</small>
+    </div>
+</section>
+
+<!-- DAILY DUAS -->
+<section class="section feature" id="duas">
+    <h2>Daily Duas</h2>
+
+    <div class="feature-card">
+        <div class="arabic">رَبِّ زِدْنِي عِلْمًا</div>
+        <p>Rabbi zidni ilma</p>
+        <p>My Lord, increase me in knowledge.</p>
+    </div>
+</section>
+
+<!-- TASBEEH -->
+<section class="section feature" id="tasbeeh">
+    <h2>Digital Tasbeeh</h2>
+
+    <div class="feature-card tasbeeh">
+        <div id="count">0</div>
+        <p>SubhanAllah</p>
+
+        <button onclick="increaseCount()">SUBHANALLAH</button>
+        <button onclick="resetCount()" class="reset-btn">RESET</button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2>LOST IN SUJOOD</h2>
+    <p>May Allah guide us all to the straight path.</p>
+    <p>© 2026 Lost in Sujood</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
